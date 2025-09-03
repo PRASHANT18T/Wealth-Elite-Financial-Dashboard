@@ -1,0 +1,5 @@
+{
+  "name": "Wealth Elite Financial Dashboard",
+  "description": "A modern, responsive financial dashboard application built with React and Tailwind CSS, providing a comprehensive overview of key financial metrics, including AUM, SIP, client data, and business performance through interactive charts and statistics.",
+  "requestFramePermissions": []
+}
